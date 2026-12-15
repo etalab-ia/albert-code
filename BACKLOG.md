@@ -1578,4 +1578,25 @@ Scénario `TESTS.md` S77 (cas C2) ✅.
 
 **DoD :** le récapitulatif d'uninstall.sh ne liste que les actions réellement effectuées, liste à part les sautées, et en `--dry-run` n'affiche jamais « Désinstallation terminée ». Scénario `TESTS.md` S77 (nouveaux cas) à écrire.
 
+### T17.2 🟡 Annoncer la bascule vers le nouvel outil dans la documentation ✅ implémenté
+
+**But :** annoncer la fin de vie d'Albert Code et la bascule vers un nouvel outil
+(successeur), de façon prête à merger au jour de la bascule.
+
+**Tâches :**
+1. `README.md` : avis de fin de vie en tête (une seule occurrence du nom du
+   successeur), statut « fin de vie », avertissement en tête de la section
+   Installation, section « Passer au nouvel outil » avant Désinstallation,
+   phrase dans Contribuer, et définition de lien `[successeur]:` en toute fin de
+   fichier.
+2. `docs/PLAN.md` et `AGENTS.md` : note d'une ou deux lignes renvoyant vers la
+   section « Passer au nouvel outil » du README.
+
+**DoD :** avis de fin de vie en tête du README, section « Passer au nouvel
+outil », notes dans `docs/PLAN.md` et `AGENTS.md`. Nom et URL du nouvel outil
+présents chacun une seule fois dans le README et nulle part ailleurs, aucune
+commande d'installation recopiée. Merge au jour de la bascule seulement.
+
+Pas de ligne `FEEDBACK.md` (ce n'est pas un retour utilisateur), pas de scénario
+`TESTS.md`.
 
